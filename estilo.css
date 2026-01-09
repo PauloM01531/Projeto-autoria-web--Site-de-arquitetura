@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    
+    font-size: 16px;
+    background-color: #111111;
+}
+#area-cabecalho{
+    
+    background-color: #EB3986;
+    padding: 10px;
+    text-align: center;
+}
+#area-logo, #area-menu{
+    padding: 10px;
+}
+.active{
+    background-color:  grey;
+}
+#leia_mais{
+    font-size: 15px;
+}
+#area-principal{
+    width: 1300px;
+    padding: 15px;
+    margin: auto;
+    
+}
+h2 img{
+    text-align: center;
+}
+#area-postagens{
+    width: 66%;
+    float: left;
+    margin-left: 15%;
+}
+
+#area-lateral{
+    width: 19%;
+    float: right;
+}
+iframe{
+    width:98%;
+    height: 400px;
+}
+
+#rodape{
+    clear: both;
+    text-align: center;
+    padding: 0.77%;
+    background-color:#EB3986;
+}
+.lateral_home{
+    margin-top: 1.15%;
+}
+.lateral_projetos{
+    margin-top: 4.65%;
+}
+.lateral_layout{
+    margin-top: 18%;
+}
+.postagem0{
+    font-size: 138%;
+    padding: 2.8%;
+    background-color: #ffffff00;
+}
+.postagem1{
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #21212100;
+}
+.postagem2{
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #21212100;
+}
+.postagem3{
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #21212100;
+}
+a{
+    font-size: x-large;
+    text-decoration: none;
+}
+a:link, a:visited{
+    color: rgb(83, 169, 240);
+
+}
+
+a:hover{
+    text-decoration: underline;
+}
+#area-cabecalho a:link, #area-cabecalho a:visited{
+    color: #ffff;
+    padding: 8px 12px;
+}
+#area-cabecalho a:hover{
+    color: black;
+    background-color: #ffff;
+    text-decoration: none;
+}
+p{
+    color: #ffff;
+}
+h1{
+    font-size: 2.5em;
+    color: #111111;
+}
+.branco{
+    color: #ffff;
+}
+h2{
+    color: #EB3986;
+    text-align: center;
+}
+h3{
+    text-align: center;
+    padding: 5px;
+    background-color: #EB3986;
+    color: #ffff;
+}
+.esquerda{
+    display: inline-block;
+}
+.direita{
+   display: inline-block;
+   float: right;
+    
+}
+#qdareas{
+    text-align: center;
+}
+table{
+    border-color: #ffff;
+    color:#EB3986;
+}
+table.qdareas, td, th{
+border: 1px solid black;
+text-align: center;
+}
+tr:hover{
+background-color: #f5f5f5;
+}
+p{
+    text-align: justify;
+}
+#endereco, #contatos{
+    text-align: center;
+}
+.data-postagem{
+    font-size: 0.8em;
+    border-bottom: 1px solid #f4f4f4;
+    padding-bottom: 10px;
+    display: block;
+    color: #ffff;
+}
+.one{
+    margin: 8px;
+    
+}
+fieldset{
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color:#EB3986;
+    padding: 20px;
+}
+#area-formulario{
+    width: 520px;
+    padding: 15px;
+    margin: auto;
+    
+}
+#dados{
+    color: #ffff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+   
+
+}
+#reset{
+    float: left;
+    background-color: #f44336;
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#enviar{
+      background-color: #4CAF50;
+      color: #fff;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      float: right;
+}
+.float-left {
+    float: left;
+  }
+
+  .float-right {
+    float: right;
+  }
+  .clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+  .btn-submit {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .area-cadastro{
+    width: 680px;
+    padding: 15px;
+    margin: auto;
+}
+.btn-reset{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color:  red;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
